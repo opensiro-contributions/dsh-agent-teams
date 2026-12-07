@@ -39,7 +39,7 @@
 
 **On-top distinctness:** #351 mutation reusable, not prospective evaluation; no equivalent first-party constructor identified after examining configuration, captain tools, profiles and generic hooks.
 
-**Source ambiguity / rights blockers:** #351 unmerged; accepted API unknown. No verified live provider health or runtime tests. Initial DORMANT/PAUSE.
+**Source ambiguity / rights blockers:** #351 unmerged; accepted API unknown. No verified live provider health or runtime tests. Owner RESUME recorded; ACTIVE/ALLOW.
 
 ## 3. Minimal complete S4 first-party C construction
 **Required property:** Developer composes autonomous evaluator whose future-oriented choice actually changes subsequent authorized operation and receives observed result.
@@ -99,7 +99,7 @@
 
 **Cost status:** NOT_MEASURED
 
-**Next permitted action:** Initial bootstrap only; after RESUME recheck source/native overlap, history and exact draft consent separately. No implementation now.
+**Next permitted action:** Owner RESUME recorded; recheck source/native overlap, history and exact draft consent separately. No implementation now.
 
 **Human backlink:** [issue.md](issue.md)
 

@@ -93,6 +93,6 @@ NOT_MEASURED. Matched native manual/fallback vs prospective route decision; incl
 
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md)
 
-**Rights and publication:** MIT; initial DORMANT/PAUSE. Fork Issues disabled. Original #349 comment draft only; history and exact consent required.
+**Rights and publication:** MIT; owner RESUME, ACTIVE/ALLOW. Fork Issues disabled. Original #349 comment draft only; history and exact consent required.
 
 **AI disclosure:** AI-assisted research and draft; no runtime validation performed.

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "original_repository": "NanmiCoder/dsh-agent-teams",
   "working_fork": "opensiro-contributions/dsh-agent-teams",
-  "attention": "DORMANT",
-  "owner_control": "PAUSE",
-  "last_event_id": "2026-12-07T113512Z--roadmap-bootstrap",
-  "updated_at": "2026-12-07T11:35:12Z"
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "last_event_id": "2026-12-07T152000Z--owner-resume",
+  "updated_at": "2026-12-07T15:20:00Z"
 }

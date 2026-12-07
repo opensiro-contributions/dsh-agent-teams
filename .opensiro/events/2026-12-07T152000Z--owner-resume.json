@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-07T152000Z--owner-resume",
+  "recorded_at": "2026-12-07T15:20:00Z",
+  "actor": "xLagerFeuer (owner instruction in current conversation; recorded by AI-assisted executor)",
+  "kind": "DECISION",
+  "case_id": "prospective-member-route-adaptation-20261207",
+  "decision": "RESUME: ACTIVE/ALLOW",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/dsh-agent-teams/commit/96d69b91d229c6525271640cab534f56018a1db0",
+    "https://github.com/NanmiCoder/dsh-agent-teams/issues/349"
+  ],
+  "next_action": "Recheck native overlap, publication history and persisted exact draft; request separate exact publication approval. No implementation or external POST authorized."
+}
