@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-07T113512Z--roadmap-bootstrap",
+  "recorded_at": "2026-12-07T11:35:12Z",
+  "actor": "AI-assisted OpenSiro roadmap executor",
+  "kind": "DECISION",
+  "case_id": "prospective-member-route-adaptation-20261207",
+  "decision": "GO / NEEDS_EVIDENCE; initial DORMANT/PAUSE under restrictive bootstrap protocol, not an owner ALLOW",
+  "evidence_urls": [
+    "https://github.com/opensiro/upstream/blob/570e3cfc4dffa5e9ef7b6e519f336262779b7598/docs/FORK_METADATA.md",
+    "https://github.com/NanmiCoder/dsh-agent-teams/issues/349",
+    "https://github.com/NanmiCoder/dsh-agent-teams/pull/351"
+  ],
+  "next_action": "Wait for owner RESUME; no public publication without exact consent"
+}
